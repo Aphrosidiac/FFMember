@@ -195,7 +195,7 @@ export async function paintCardFaces() {
     c.fillStyle = fill;
     label(c, 'MEMBER', 150, 190, 52, 16);
     label(c, 'FF DEV STUDIO', 150, H - 130, 44, 8);
-    label(c, 'KUALA LUMPUR', W - 150, H - 130, 44, 8, 'right');
+    label(c, 'KUALA TERENGGANU', W - 150, H - 130, 44, 8, 'right');
   }
 
   // ---------- back ----------
