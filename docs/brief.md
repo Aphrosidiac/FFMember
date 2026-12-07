@@ -19,7 +19,7 @@ FAQ and modal flows. Every line of code, every word and every image is FF's own 
 
 - **Product name:** FF Member — FF Dev Studio's managed-care plans (Care / Maintain / Evolve) presented
   as a membership with a members' card.
-- **Owner / brand:** FF Dev Studio (FF DEV STUDIO, 202603234793), Kuala Lumpur.
+- **Owner / brand:** FF Dev Studio (FF DEV STUDIO, 202603234793), Kuala Terengganu.
 - **Brand kit:** `~/Desktop/dev/ffdevstudio/brand-system` — FF mark and lockup SVGs, Instrument Sans
   only (SIL OFL; the kit's serif italic is not used on this site), palette Ink #0B0B0A, Bone #F3EFE4, Graphite #242421, Field Grey #8B8981,
   no Signal Lime on this site (Fakhrul, 2026-10-04): contrast does the signalling.

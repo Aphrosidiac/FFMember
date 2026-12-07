@@ -1,4 +1,4 @@
-// Kuala Lumpur local time in every [data-clock]; [data-seconds] adds seconds.
+// Malaysia local time (GMT+8) in every [data-clock]; [data-seconds] adds seconds.
 const short = new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Kuala_Lumpur', hour: '2-digit', minute: '2-digit', hour12: false });
 const long = new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Kuala_Lumpur', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false });
 
